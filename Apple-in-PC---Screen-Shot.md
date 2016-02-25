@@ -44,3 +44,17 @@ Crazy Cycles 2
 
 ![FT - Crazy Cycles 2](https://github.com/sosaria7/img/blob/master/appleinpc/screenshot/3.png)
 
+
+**Scan line enabled**
+
+Mono image
+
+![Mono image](https://github.com/sosaria7/img/blob/master/appleinpc/screenshot/10.png)
+
+Untima 5
+
+![Ultima 5](https://github.com/sosaria7/img/blob/master/appleinpc/screenshot/11.png)
+
+Karateka
+
+![Karateka](https://github.com/sosaria7/img/blob/master/appleinpc/screenshot/12.png)
