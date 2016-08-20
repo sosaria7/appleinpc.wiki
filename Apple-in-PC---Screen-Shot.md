@@ -4,45 +4,45 @@
 
 AZTEC
 
-![AZTEC](https://github.com/sosaria7/img/blob/master/appleinpc/screenshot/4.png)
+![AZTEC](https://github.com/sosaria7/img/blob/master/appleinpc/screenshot/1.png)
 
 Color & Mix
 
-![Color & Mix](https://github.com/sosaria7/img/blob/master/appleinpc/screenshot/5.png)
+![Color & Mix](https://github.com/sosaria7/img/blob/master/appleinpc/screenshot/2.png)
 
 Color Test
 
-![HiRes Color Test](https://github.com/sosaria7/img/blob/master/appleinpc/screenshot/6.png)
+![HiRes Color Test](https://github.com/sosaria7/img/blob/master/appleinpc/screenshot/3.png)
 
 
 **Double Hi-Res**
 
 Kings Quest 2
 
-![Kings Quest 2](https://github.com/sosaria7/img/blob/master/appleinpc/screenshot/7.png)
+![Kings Quest 2](https://github.com/sosaria7/img/blob/master/appleinpc/screenshot/4.png)
 
 Spy vs Spy 3
 
-![Spy vs Spy 3](https://github.com/sosaria7/img/blob/master/appleinpc/screenshot/8.png)
+![Spy vs Spy 3](https://github.com/sosaria7/img/blob/master/appleinpc/screenshot/5.png)
 
 Dazzle Draw
 
-![Dazzle Draw](https://github.com/sosaria7/img/blob/master/appleinpc/screenshot/9.png)
+![Dazzle Draw](https://github.com/sosaria7/img/blob/master/appleinpc/screenshot/6.png)
 
 
 **French Touch**
 
 Scroll Scroll Scroll
 
-![FT - Scroll Scroll Scroll](https://github.com/sosaria7/img/blob/master/appleinpc/screenshot/1.png)
+![FT - Scroll Scroll Scroll](https://github.com/sosaria7/img/blob/master/appleinpc/screenshot/7.png)
 
 Ansi Story
 
-![FT - Ansi Story](https://github.com/sosaria7/img/blob/master/appleinpc/screenshot/2.png)
+![FT - Ansi Story](https://github.com/sosaria7/img/blob/master/appleinpc/screenshot/8.png)
 
 Crazy Cycles 2
 
-![FT - Crazy Cycles 2](https://github.com/sosaria7/img/blob/master/appleinpc/screenshot/3.png)
+![FT - Crazy Cycles 2](https://github.com/sosaria7/img/blob/master/appleinpc/screenshot/9.png)
 
 
 **Scan line enabled**
