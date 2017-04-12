@@ -6,7 +6,7 @@ AZTEC
 
 ![AZTEC](https://github.com/sosaria7/img/blob/master/appleinpc/screenshot/1.png)
 
-Color & Mix
+Colors & Mixes
 
 ![Color & Mix](https://github.com/sosaria7/img/blob/master/appleinpc/screenshot/2.png)
 
