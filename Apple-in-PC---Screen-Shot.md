@@ -51,7 +51,7 @@ Mono image
 
 ![Mono image](https://github.com/sosaria7/img/blob/master/appleinpc/screenshot/10.png)
 
-Untima 5
+Ultima 5
 
 ![Ultima 5](https://github.com/sosaria7/img/blob/master/appleinpc/screenshot/11.png)
 
